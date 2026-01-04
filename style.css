@@ -1,0 +1,105 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background: rgb(138, 154, 171);
+    min-height: 100vh;
+}
+.header{
+    width: 100%;
+    height: 70px;
+    background: purple;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5%;
+    animation: check1 linear infinite 2s;  
+    position: sticky; 
+}
+
+.header h2{
+    font-size: 1.2em;
+    font-weight: 510;
+    color: #ffffff;
+}
+.header button{
+    padding: 8px 15px;
+    background: rgb(240, 128, 240);
+    border: 1px solid black;
+    border-radius: 4px;
+    font-weight: 520;
+    cursor: pointer;
+    outline: none;
+    transition: all ease-in 0.25s;
+    color: #ffffff;
+    transition: all ease-in 0.2s;
+    box-shadow: 0 2px 5px #dddddd55;
+}
+.header button:hover{
+    background: linear-gradient(280deg, rgb(119, 208, 220), rgb(74, 224, 74));
+}
+.header button:active{
+    background: rgb(221, 88, 206);
+    color: white;
+    transform: translateY(-1px);
+    
+}
+.container{
+    width: 360px;
+    padding: 1.2em;
+    background: rgba(245, 245, 245, 0.784);
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+    border-radius: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    gap: 1em;
+    transition: all ease-in 0.2s;
+}
+.container:hover{
+    box-shadow: 0 0 0 rgb(25, 25, 25);
+}
+.container img{
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    border: 2px solod #eee;
+    object-fit: cover;
+    box-shadow: 2px 3px 7px rgba(98, 67, 98, 0.663);
+
+}
+.container .input-field,
+.container .input-group .input-field{
+    width: 100%;
+}
+.container .input-field label,
+.container .input-group .input-field label{
+    font-size: 0.9em;
+    font-weight: 520;
+    text-transform: capitalize;
+}
+.container .input-field p{
+    font-size: 0.85em;
+    font-weight: 490;
+    color: #111827;
+}
+.container .input-group{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+
+}
+.container .input-group .input-field:last-child{
+    text-align: end;
+}
